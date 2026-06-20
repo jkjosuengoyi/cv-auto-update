@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - CV Auto-Update</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Administration du CV</h1>
+        
+        <div class="api-key-section">
+            <h2>🔑 Clé API</h2>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <input type="password" id="apiKey" placeholder="Entrez votre clé API" style="flex: 1; padding: 10px; border-radius: 8px; border: 1px solid #ddd;">
+                <button id="saveApiKey" style="margin:0;">Sauvegarder</button>
+            </div>
+            <div style="margin-top: 8px; font-size: 12px; color: #666;">
+                Clé par défaut: <code>cv-admin-secret-key-2024</code>
+            </div>
+        </div>
+
+        <div id="editor" style="display:none;">
+            <h2>✏️ Éditeur du CV</h2>
+            
+            <div class="form-group">
+                <label>Nom complet :</label>
+                <input type="text" id="fullName" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Titre :</label>
+                <input type="text" id="title" class="form-control">
+            </div>
+
+            <div class="form-group">
+                <label>Contact (JSON) :</label>
+                <textarea id="contact" rows="3" class="form-control" placeholder='{"email":"exemple@email.com","phone":"+243..."}'></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Langues (JSON) :</label>
+                <textarea id="languages" rows="2" class="form-control" placeholder='[{"name":"Français","level":"Courant"}]'></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Expertise (JSON) :</label>
+                <textarea id="expertise" rows="2" class="form-control" placeholder='["Node.js","React"]'></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Expériences (JSON) :</label>
+                <textarea id="experience" rows="4" class="form-control" placeholder='[{"title":"Développeur","company":"Entreprise","period":"2020-2024","missions":["Mission 1"]}]'></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Projets (JSON) :</label>
+                <textarea id="projects" rows="3" class="form-control" placeholder='[{"name":"Projet 1","tech":"React","link":"https://..."}]'></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Formations (JSON) :</label>
+                <textarea id="education" rows="3" class="form-control" placeholder='[{"degree":"Master","institution":"Université","year":"2020"}]'></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Compétences (JSON) :</label>
+                <textarea id="skills" rows="2" class="form-control" placeholder='["Compétence 1","Compétence 2"]'></textarea>
+            </div>
+
+            <div style="margin-top: 20px;">
+                <button id="saveBtn">💾 Sauvegarder</button>
+                <button id="viewBtn">👁️ Voir le CV</button>
+            </div>
+        </div>
+
+        <div id="message"></div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

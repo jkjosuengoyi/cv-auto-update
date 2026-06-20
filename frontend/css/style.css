@@ -1,0 +1,377 @@
+﻿/* ===== STYLES GÉNÉRAUX ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e8ecf1;
+    padding: 30px 20px;
+    color: #2d3436;
+}
+
+.cv-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    overflow: hidden;
+}
+
+/* ===== EN-TÊTE AVEC PHOTO ===== */
+.cv-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 35px 40px;
+    background: linear-gradient(135deg, #2d3436 0%, #1a1a2e 100%);
+    color: white;
+}
+
+.photo-container {
+    flex-shrink: 0;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #6c5ce7;
+    overflow: hidden;
+    background: #2d3436;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(108, 92, 231, 0.4);
+}
+
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-placeholder {
+    font-size: 60px;
+    color: #6c5ce7;
+    background: #2d3436;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.header-text h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.header-text .title {
+    font-size: 1.1rem;
+    color: #a29bfe;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.header-text .summary {
+    font-size: 0.95rem;
+    color: #dfe6e9;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+/* ===== GRILLE PRINCIPALE ===== */
+.cv-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 0;
+}
+
+/* ===== COLONNE GAUCHE ===== */
+.cv-sidebar {
+    background: #f8f9fa;
+    padding: 30px 25px;
+}
+
+.cv-sidebar .section {
+    margin-bottom: 25px;
+}
+
+.cv-sidebar .section h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #6c5ce7;
+    border-bottom: 2px solid #6c5ce7;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+/* Contact */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 0;
+    font-size: 0.9rem;
+    color: #2d3436;
+}
+
+.contact-item .icon {
+    font-size: 1.1rem;
+    width: 24px;
+    text-align: center;
+    color: #6c5ce7;
+}
+
+.contact-item a {
+    color: #2d3436;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #6c5ce7;
+}
+
+/* Langues */
+.lang-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.lang-item .level {
+    color: #6c5ce7;
+    font-weight: 500;
+}
+
+/* Expertise & Skills */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: #6c5ce7;
+    color: white;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.tag.skill {
+    background: #e9ecef;
+    color: #2d3436;
+    border: 1px solid #dee2e6;
+}
+
+/* ===== COLONNE DROITE ===== */
+.cv-main {
+    padding: 30px 35px;
+}
+
+.cv-main .section {
+    margin-bottom: 28px;
+}
+
+.cv-main .section h2 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #2d3436;
+    border-bottom: 3px solid #6c5ce7;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Expériences */
+.exp-item {
+    margin-bottom: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.exp-item:last-child {
+    border-bottom: none;
+}
+
+.exp-item h3 {
+    font-size: 1.05rem;
+    color: #2d3436;
+    margin-bottom: 2px;
+}
+
+.exp-item .company {
+    color: #6c5ce7;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.exp-item .period {
+    color: #7f8c8d;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.exp-item .missions {
+    list-style: none;
+    padding: 0;
+    margin-top: 6px;
+}
+
+.exp-item .missions li {
+    padding: 3px 0 3px 20px;
+    position: relative;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.exp-item .missions li::before {
+    content: "▸";
+    color: #6c5ce7;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Projets */
+.project-item {
+    background: #f8f9fa;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border-left: 4px solid #6c5ce7;
+}
+
+.project-item h3 {
+    font-size: 1rem;
+    color: #2d3436;
+}
+
+.project-item .tech {
+    font-size: 0.85rem;
+    color: #6c5ce7;
+    font-weight: 500;
+}
+
+.project-item p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 4px 0;
+}
+
+.project-item a {
+    color: #6c5ce7;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.project-item a:hover {
+    text-decoration: underline;
+}
+
+/* Formations */
+.edu-item {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.edu-item:last-child {
+    border-bottom: none;
+}
+
+.edu-item h3 {
+    font-size: 0.95rem;
+    color: #2d3436;
+}
+
+.edu-item .institution {
+    color: #6c5ce7;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.edu-item .year {
+    color: #7f8c8d;
+    font-size: 0.8rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .cv-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+    }
+
+    .photo-container {
+        width: 100px;
+        height: 100px;
+    }
+
+    .header-text h1 {
+        font-size: 1.8rem;
+    }
+
+    .cv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-sidebar {
+        padding: 20px;
+        order: 2;
+    }
+
+    .cv-main {
+        padding: 20px;
+        order: 1;
+    }
+}
+
+/* ===== IMPRESSION ===== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .cv-container {
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .cv-header {
+        background: #2d3436 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .cv-sidebar {
+        background: #f8f9fa !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .tag {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .photo-container {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

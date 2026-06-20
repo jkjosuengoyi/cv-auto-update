@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josué NGOYI - CV</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cv-container">
+        <!-- EN-TÊTE AVEC PHOTO -->
+        <header class="cv-header">
+            <div class="photo-container">
+                <!--
+                    Pour ajouter une photo :
+                    1. Mets une image "profile.jpg" dans le dossier frontend/assets/
+                    2. Décommente les lignes ci-dessous
+                    3. Si l'image n'existe pas, le placeholder s'affichera
+                -->
+                <img id="profilePhoto" src="/assets/profile.jpg" alt="Photo de profil" style="display:none;">
+                <div class="photo-placeholder" id="photoPlaceholder">👤</div>
+                <!-- <img src="/assets/profile.jpg" alt="Photo de Josué NGOYI"> -->
+            </div>
+            <div class="header-text">
+                <h1 id="fullName">Josué NGOYI</h1>
+                <div class="title" id="title">Développeur Full-Stack Senior</div>
+                <p class="summary" id="summary">
+                    Développeur Full-Stack passionné avec plus de 2 ans d'expérience dans la conception
+                    d'architectures web et mobiles scalables. Expert dans l'écosystème JavaScript/TypeScript.
+                </p>
+            </div>
+        </header>
+
+        <!-- GRILLE PRINCIPALE -->
+        <div class="cv-grid">
+            <!-- COLONNE GAUCHE -->
+            <aside class="cv-sidebar" id="sidebar">
+                <div class="section" id="contactSection">
+                    <h2>📞 Contact</h2>
+                    <div id="contact"></div>
+                </div>
+
+                <div class="section" id="languagesSection">
+                    <h2>🌍 Langues</h2>
+                    <div id="languages"></div>
+                </div>
+
+                <div class="section" id="expertiseSection">
+                    <h2>💻 Expertise</h2>
+                    <div id="expertise"></div>
+                </div>
+
+                <div class="section" id="skillsSection">
+                    <h2>🛠️ Compétences</h2>
+                    <div id="skills"></div>
+                </div>
+            </aside>
+
+            <!-- COLONNE DROITE -->
+            <main class="cv-main" id="main">
+                <div class="section" id="experienceSection">
+                    <h2>💼 Expériences</h2>
+                    <div id="experience"></div>
+                </div>
+
+                <div class="section" id="projectsSection">
+                    <h2>📁 Projets</h2>
+                    <div id="projects"></div>
+                </div>
+
+                <div class="section" id="educationSection">
+                    <h2>🎓 Formations</h2>
+                    <div id="education"></div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
